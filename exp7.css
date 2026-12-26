@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 14px 2.5%;
+  background: white;
+  font-family: Georgia, serif;
+}
+
+.page-box {
+  min-height: 165px;
+  border: 2px solid #222;
+  padding: 6px;
+}
+
+.title-bar {
+  height: 44px;
+  background-color: #d3d3d3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title-bar span {
+  color: red;
+  margin: 0 4px;
+}
+
+.link-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.link-row a {
+  padding: 9px 5px;
+  background-color: lightblue;
+  color: purple;
+}
+
+.account-row {
+  margin-top: 8px;
+}
+
+.account-row a {
+  background-color: lightgreen;
+}
